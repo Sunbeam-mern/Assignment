@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .registration box {
+            background-color: white;
+            width: 700px;
+            padding: 50px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 12px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: gray;
+            margin-bottom: 28px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input {
+            width: 400px;
+            padding: 14px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 9px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #667eea;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #536bd0;
+        }
+
+        .login {
+            text-align: center;
+            margin-top: 30px;
+            color: #555;
+        }
+
+        .login a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="registration box">
+            <h1>Create Account</h1>
+            <p class="subtitle">Register to get started
+            <form>
+                <label>Full Name</label>
+                <input type="Name" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="Email" placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="Number" placeholder="Enter your phone number" required>
+
+                <label>Password</label>
+                <input type="Password" placeholder="Create a password" required>
+
+                <label>Confirm Password</label>
+                <input type="Password" placeholder="Confirm your password" required>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <p class="Register">
+                Already have an account?
+                <a href="registration.html">login</a>
+            </p>
+            </p>
+
+        </div>
+    </div>
+</body>
+
+</html>
