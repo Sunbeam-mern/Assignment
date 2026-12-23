@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf3ff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    width: 600px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: black;
+}
+
+.counter {
+    background-color: #eeeeef;
+    padding: 20px;
+    font-size: 65px;
+    font-weight: bold;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    padding: 16px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+} 
+
+button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+.decrement {
+    background-color: #218838;
+}
+
+.increment {
+    background-color: red;
+}
+
+.reset {
+    background-color: #666666;
+}
+
+.examples {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    width: 600px;
+    max-width: 100%;
+}
+
+.example-box {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    padding: 15px 5px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.example-box h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.example-box p {
+    font-size: 15px;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: red;
+}
+
+.zero {
+    color: black;
+}
+
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+    }
+
+    .examples {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
